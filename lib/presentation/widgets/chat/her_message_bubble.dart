@@ -10,12 +10,12 @@ class HerMessageBubble extends StatelessWidget {
     final colors = Theme.of(context).colorScheme;
     return Column(
       //crossAxisAlignment es para alinear los hijos del Column, en este caso a la derecha
-      crossAxisAlignment: CrossAxisAlignment.end,
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Container(
           //BoxDecoration es un widget que nos permite poner un color de fondo y un borde redondeado al contenedor
           decoration: BoxDecoration(
-            color: colors.primary,
+            color: colors.secondary,
             //borderRadius es para poner un borde redondeado al contenedor, en este caso de 20.0
             borderRadius: BorderRadius.circular(10),
           ),

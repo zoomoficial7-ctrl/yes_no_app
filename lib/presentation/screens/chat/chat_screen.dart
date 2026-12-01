@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:yes_no_app/presentation/widgets/chat/her_message_bubble.dart';
 import 'package:yes_no_app/presentation/widgets/chat/my_message_bubble.dart';
 
 //stless para crear un widget sin estado, que no cambia y poder usarlo en cualquier parte de la aplicacion
@@ -61,7 +62,15 @@ class ChatView extends StatelessWidget {
             //itemBuilder es una funcion que nos permite construir cada elemento de la lista, en este caso un Text con el mensaje
             itemBuilder: (context, index)
             {
-              return MyMessageBubble();
+
+              if(index % 2 == 0)
+              {
+                return HerMessageBubble();
+              }
+              else
+              {
+                return MyMessageBubble();
+              }           
             })),
             
         
