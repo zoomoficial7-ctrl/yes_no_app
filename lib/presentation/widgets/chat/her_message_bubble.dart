@@ -56,6 +56,21 @@ class _imageBubble extends StatelessWidget
         height: 150,
         fit: BoxFit.cover, //BoxFit.cover es para que la imagen se ajuste al tamaño del contenedor, en este caso recortando la imagen si es necesario
         
+        //loadingBuilder es un atributo de Image.network que nos permite mostrar un widget mientras se carga la imagen, en este caso un CircularProgressIndicator
+        loadingBuilder: (context, child, loadingProgress) {
+          if ( loadingProgress == null) 
+          {
+            return child;
+          } 
+          return CircularProgressIndicator(
+            //loadingProgress es un objeto que nos permite obtener el progreso de la carga de la imagen, en este caso para mostrar un indicador de carga mientras se carga la imagen
+            value: loadingProgress.expectedTotalBytes != null
+            //Si expectedTotalBytes es null, significa que no se puede calcular el progreso de la carga, en este caso mostramos un indicador de carga indeterminado
+                ? loadingProgress.cumulativeBytesLoaded /
+                    loadingProgress.expectedTotalBytes!
+                : null,
+          );
+        },
         
       ),
     );

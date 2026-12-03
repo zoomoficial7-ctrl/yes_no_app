@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:yes_no_app/presentation/widgets/chat/her_message_bubble.dart';
 import 'package:yes_no_app/presentation/widgets/chat/my_message_bubble.dart';
+import 'package:yes_no_app/presentation/widgets/shared/message_field_box.dart';
 
 //stless para crear un widget sin estado, que no cambia y poder usarlo en cualquier parte de la aplicacion
 //ctrl + . para crear constructor
@@ -72,6 +73,9 @@ class ChatView extends StatelessWidget {
                 return MyMessageBubble();
               }           
             })),
+
+            
+            MessageFieldBox(),
             
         
         ],),
