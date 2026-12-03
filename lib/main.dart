@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
 
       //Llamamos a la clase aparte que tiene el tema
-      theme: AppTheme(selectColor: 4).theme(),
+      theme: AppTheme(selectColor: 1).theme(),
 
       //Quitar banderin de debug de la esquina
       debugShowCheckedModeBanner: false,

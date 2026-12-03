@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
  //Diferentes colores
 const Color c1 = Color.fromARGB(0, 216, 32, 32);
-const Color c2 = Color.fromARGB(0, 236, 232, 232);
+const Color c2 = Colors.blue;
 const Color c3 = Color.fromARGB(0, 14, 209, 160);
 const Color c4 = Color.fromARGB(0, 132, 9, 136);
 const Color c5 = Color.fromARGB(0, 214, 201, 10);

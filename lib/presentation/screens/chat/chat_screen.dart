@@ -13,7 +13,7 @@ class ChatScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Hola'),
+        title: Text('Raul'),
         //leading es para poner un widget a la izquierda del titulo, en este caso un avatar
         //CircleAvatar es un widget que muestra una imagen en forma de circulo
         //Padding es un widget que añade espacio alrededor de otro widget, en este caso alrededor del CircleAvatar
@@ -22,7 +22,7 @@ class ChatScreen extends StatelessWidget {
           child: CircleAvatar(
             //CircleAvatar tiene un atributo backgroundImage que es de tipo ImageProvider.
             //backgroundImage es para poner una imagen de fondo al CircleAvatar, en este caso una imagen de internet
-            backgroundImage: NetworkImage('https://imgs.search.brave.com/me9Pol8XBdacgjbRknMUcfXS9sO-GUHS2ExqAc-8jbc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L2ZvdG9zLXByZW1p/dW0vbGFwaWRhLWFu/dGlndWEtZGVzZ2Fz/dGFkYS1jZW1lbnRl/cmlvLWNlc3BlZF8x/Mjk3MjU4LTQ3MzU5/LmpwZz9zZW10PWFp/c19oeWJyaWQmdz03/NDAmcT04M'),
+            backgroundImage: NetworkImage('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Tw1kdQ6c_1OMMD07lpl8AH5z0dzFTPwCeIlh3TuYtA&s=10'),
           ),
         ),
       ),
