@@ -3,7 +3,8 @@ import 'package:material_ui/material_ui.dart';
 
 //Creamos un widget para el mensaje del usuario, que es un contenedor rojo con un texto dentro
 class MyMessageBubble extends StatelessWidget {
-  const new({super.key});
+  final String mensaje;
+  const new({super.key, required this.mensaje});
 
   @override
   Widget build(BuildContext context) {
@@ -24,7 +25,7 @@ class MyMessageBubble extends StatelessWidget {
           width: 100,
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 8.0),
-            child: Text('Sint veniam tempor ',style: TextStyle(color: Colors.white)),
+            child: Text(mensaje, style: TextStyle(color: Colors.white)),
           ),
         ),
         //SizedBox es un widget que nos permite poner un espacio entre dos widgets, en este caso entre el contenedor y el siguiente mensaje

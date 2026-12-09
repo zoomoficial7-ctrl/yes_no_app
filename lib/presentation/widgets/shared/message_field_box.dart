@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:yes_no_app/presentation/widgets/chat/her_message_bubble.dart';
 
 class MessageFieldBox extends StatelessWidget {
    new({super.key});
@@ -28,6 +29,7 @@ class MessageFieldBox extends StatelessWidget {
     final inputDecoration = InputDecoration(
         //Filled es un atributo de InputDecoration que nos permite poner un color de fondo al TextFormField, en este caso el color primario de la paleta de colores de nuestra aplicacion
         filled: true,
+        
         //HintText es un atributo de InputDecoration que nos permite poner un texto dentro del TextFormField, en este caso "Escribe un mensaje"
         hintText: 'Escribe un mensaje',
         //suffixIcon es un atributo de InputDecoration que nos permite poner un icono al final del TextFormField, en este caso un icono de enviar
@@ -56,6 +58,8 @@ class MessageFieldBox extends StatelessWidget {
       decoration: inputDecoration,
       focusNode: focusNode, //FocusNode es un atributo de TextFormField que nos permite controlar el foco del TextFormField, en este caso para que se pueda enfocar y desenfocar el TextFormField
       onFieldSubmitted: (value) {
+
+       
         //Aqui iria la logica para enviar el mensaje cuando se pulsa enter
         //Por ejemplo, podriamos obtener el valor del TextFormField y enviarlo a un servicio
         textController.clear(); //Limpiamos el TextFormField despues de enviar el mensaje

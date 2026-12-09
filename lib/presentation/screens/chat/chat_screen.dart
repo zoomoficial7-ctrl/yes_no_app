@@ -8,10 +8,13 @@ import 'package:yes_no_app/presentation/widgets/shared/message_field_box.dart';
 //ctrl +  espacio para ver los metodos que tiene la clase
 
 class ChatScreen extends StatelessWidget {
+
   const new({super.key});
+  
 
   @override
   Widget build(BuildContext context) {
+  
     return Scaffold(
       appBar: AppBar(
         title: Text('Raul'),
@@ -29,9 +32,6 @@ class ChatScreen extends StatelessWidget {
       ),
 
       body: ChatView()
-
-
-
     );
   }
 }
@@ -39,12 +39,24 @@ class ChatScreen extends StatelessWidget {
 //Creamos un widget para el cuerpo de la pantalla de chat, que es donde se mostraran los mensajes y el input para enviar mensajes
 //Se llamara mas adelante desde el body del Scaffold de la pantalla de chat
 class ChatView extends StatelessWidget {
-  const new({
-    super.key,
-  });
-
+  
+  const new({super.key}); 
+  
   @override
   Widget build(BuildContext context) {
+
+    final hisMessages = [
+      "Hola, ¿cómo estás?",
+      "¿Qué has hecho hoy?",
+      "¿Quieres salir a caminar?",
+    ];
+
+    final myMessages = [
+      "Estoy bien, gracias. ¿Y tú?",
+      "Hoy he estado trabajando en un proyecto de Flutter.",
+      "Sí, me encantaría.",
+    ];
+
     //Creamos un Column para poner los mensajes y el input de enviar mensajes, uno encima del otro
     //SafeArea es un widget que nos permite poner un widget dentro de un area segura, es decir, que no se solape con la barra de estado, la barra de navegacion o el notch del dispositivo
     return SafeArea(
@@ -59,25 +71,21 @@ class ChatView extends StatelessWidget {
             //ListView.builder es un widget que nos permite crear una lista de widgets de manera dinamica, en este caso para los mensajes
             child: ListView.builder(
             //itemCount es el numero de elementos que tendra la lista, en este caso 10 mensajes
-            itemCount: 10,  
+            itemCount: myMessages.length + hisMessages.length,  
             //itemBuilder es una funcion que nos permite construir cada elemento de la lista, en este caso un Text con el mensaje
             itemBuilder: (context, index)
             {
-
               if(index % 2 == 0)
               {
-                return HerMessageBubble();
+                 
+                return HerMessageBubble(mensaje: hisMessages[index ~/ 2]);
               }
               else
               {
-                return MyMessageBubble();
+                return MyMessageBubble(mensaje: myMessages[index ~/ 2]);
               }           
             })),
-
-            
             MessageFieldBox(),
-            
-        
         ],),
       ),
     );
